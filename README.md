@@ -4,6 +4,14 @@ Real-robot VR teleoperation and high-frequency RTDE control experiments for a Un
 
 This repository presents a focused subset of a larger local research workspace. It contains no tactile or other sensor-collection code and no private experiment data.
 
+## Demo
+
+![UR5e VR teleoperation demo](assets/ur5e-vr-demo.gif)
+
+[Watch the full 12-second demo](assets/ur5e-vr-demo.mp4)
+
+**Control path:** VR input at 25 Hz → position/orientation mapping → RTDE control at 125 Hz → real UR5e.
+
 ## What I contributed
 
 - VR position and orientation mapping to UR5e TCP commands.
@@ -72,4 +80,4 @@ The VR scripts expect the pose-stream format used in the original experiment. Ha
 
 ## License
 
-The整理 code in this repository is released under the MIT License. Robot vendor SDKs and models remain subject to their own licenses.
+The code in this repository is released under the MIT License. Robot vendor SDKs and models remain subject to their own licenses.
